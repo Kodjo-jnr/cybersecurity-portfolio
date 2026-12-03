@@ -38,7 +38,7 @@ This is a personal project, done on my own accounts, with my own data. It is tra
 
 ## RESULTS
 
-Completed from the live run of December 2, 2026. Working records: `inventory-run-2026-12-02.md` and `audit-log-run-2026-12-02.md` in this folder.
+Completed from the live run of December 2, 2026. The full working records are kept private; the public record for this run is `results-summary-redacted.md` in this folder.
 
 - Date of live run: December 2, 2026
 - Apps inventoried: 54 (the account page reports 59 linked apps; roughly 5 entries fell in screenshot gaps and are carried as an open item, not silently dropped)
