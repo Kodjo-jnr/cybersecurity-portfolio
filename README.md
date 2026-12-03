@@ -25,6 +25,9 @@ Training portfolio: lab investigations and scenario work products, built to show
 7. **Risk, Vulnerability, and Threat-Modelling Coursework** (`07-risk-vulnerability-threat-modelling.md`)
    A security risk assessment report's hardening recommendations (MFA, firewall rules, IPS, SIEM log analysis); the bank-scenario risk register exercise (scores not completed, stated plainly); a completed NIST SP 800-30-guided vulnerability assessment of a publicly accessible database server; and a full seven-stage PASTA threat model of a sneaker company's app.
 
+   8. **AI Governance Access Review — Personal Project** (`ai-governance-access-review/`)
+   A live access review of the third-party apps connected to my own Google account, run December 2, 2026 with a three-agent method (Discovery inventory, Access Reviewer recommendations, Audit Logger) and me making every final decision. 54 of 59 linked apps inventoried, 21 permission detail pages captured, 2 HIGH findings, 49 kept and 5 unrecognized sign-in-only apps revoked by me. Verification completed the same evening, with its basis (my own observation; screenshots for 2 of 5 revocations) stated  plainly in the project README.
+
 ## Background
 
 - Mental Health Worker I, Worcester Recovery Center and Hospital (2023–present): three years handling protected health information under HIPAA in a Massachusetts state hospital.
